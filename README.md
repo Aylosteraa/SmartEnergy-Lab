@@ -108,40 +108,6 @@ npm install
 npm run dev
 ```
 
-### 5. Run the backend separately (development)
-
-Create and activate a Python virtual environment:
-
-```bash
-python -m venv venv
-```
-
-On Windows:
-
-```bash
-venv\Scripts\activate
-```
-
-On Linux/macOS:
-
-```bash
-source venv/bin/activate
-```
-
-Install dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
-Start the FastAPI application using the project's configured entry point:
-
-```bash
-uvicorn main:app --reload
-```
-
-*Note: The backend entry-point module and working directory must match the actual project structure.*
-
 ## Project Goal
 
 The main goal of SmartEnergy Lab is to make energy management more efficient, intelligent, and accessible by combining IoT technologies, real-time data processing, and machine learning.
